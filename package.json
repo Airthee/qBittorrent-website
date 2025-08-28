@@ -16,6 +16,7 @@
   "devDependencies": {
     "@11ty/eleventy": "3",
     "@stylistic/eslint-plugin": "*",
+    "@types/swagger-ui": "^5.21.1",
     "eslint": "*",
     "eslint-plugin-html": "*",
     "html-validate": "*",
@@ -31,5 +32,8 @@
   },
   "workspaces": [
     "atom_generator"
-  ]
+  ],
+  "dependencies": {
+    "swagger-ui": "^5.28.0"
+  }
 }
